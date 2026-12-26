@@ -129,3 +129,4 @@ cd Students
 - [ML with Keras & Tensorflow](https://github.com/ageron/handson-ml3)
 - [LLM Engenieer](https://github.com/PacktPublishing/LLM-Engineers-Handbook)
 - [Diseñando Sistemas MultiAgentes](https://multiagentbook.com/)
+- [DeepLearning.AI](https://www.deeplearning.ai/)
